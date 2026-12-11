@@ -1,3 +1,6 @@
 Hello DevOps Engineer
 Login Feature Added
 Added all features
+Profile Feature Added
+Search Feature Added
+Save Feature Added
